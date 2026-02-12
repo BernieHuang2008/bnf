@@ -1,0 +1,5 @@
+<cmd_create> ::= "create" <phyobj_type> <as_name> <with_properties>
+<as_name> ::= "as" <identifier> | ""
+<with_properties> ::= "with" <property_list> | ""
+<property_list> ::= <property> | <property> "," <property_list>
+<property> ::= <assignment>

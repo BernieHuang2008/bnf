@@ -1,0 +1,4 @@
+{
+    "expr": "<term> \"+\" <expr> | <term>",
+    "term": "\"a\" | \"b\""
+}
